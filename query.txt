@@ -1,0 +1,46 @@
+1. Total Sales Per Category:
+{ "_id": "Electronics", "totalAmount": 3300 }
+{ "_id": "Fashion", "totalAmount": 800 }
+
+2. Total Sales Per Month:
+{ "_id": "01", "totalAmount": 1000 }
+{ "_id": "02", "totalAmount": 1400 }
+{ "_id": "03", "totalAmount": 1300 }
+{ "_id": "04", "totalAmount": 400 }
+
+3. Highest Selling Product:
+{ "_id": "Laptop", "totalAmount": 1650 }
+
+4. Average Sale Amount:
+{ "_id": null, "avgAmount": 433.33 }
+
+5. Sales Count Per Month:
+{ "_id": "01", "count": 2 }
+{ "_id": "02", "count": 3 }
+{ "_id": "03", "count": 2 }
+{ "_id": "04", "count": 2 }
+
+6. Total Sales Per Region:
+{ "_id": "North", "totalAmount": 1300 }
+{ "_id": "South", "totalAmount": 900 }
+{ "_id": "West", "totalAmount": 1850 }
+{ "_id": "East", "totalAmount": 50 }
+
+7. Top 3 Revenue-Generating Products:
+{ "_id": "Laptop", "totalAmount": 1650 }
+{ "_id": "TV", "totalAmount": 1000 }
+{ "_id": "Mobile", "totalAmount": 500 }
+
+8. Total Transactions Per Category:
+{ "_id": "Electronics", "totalSales": 5 }
+{ "_id": "Fashion", "totalSales": 4 }
+
+9. Average Sales Amount Per Region:
+{ "_id": "North", "avgAmount": 433.33 }
+{ "_id": "South", "avgAmount": 300 }
+{ "_id": "West", "avgAmount": 925 }
+{ "_id": "East", "avgAmount": 50 }
+
+10. Total Sales for Electronics and Fashion:
+{ "_id": "Electronics", "totalAmount": 3300 }
+{ "_id": "Fashion", "totalAmount": 800 }
